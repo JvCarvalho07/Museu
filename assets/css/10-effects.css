@@ -1,0 +1,2 @@
+.reveal{opacity:0;transform:translateY(12px);transition:.55s ease}.reveal.is-in{opacity:1;transform:none}.wall-kaun{background:linear-gradient(to bottom right,#2f1d16,#211712,#120e0c)}.wall-elytas{background:linear-gradient(to bottom right,#241913,#1b1410,#110d0b)}.wall-myst{background:linear-gradient(to bottom right,#1a1817,#121110,#0a0a09)}.wall-cataclysm{background:linear-gradient(to bottom right,#11100f,#0c0b0b,#060606)}
+.link-arrow::after{content:" →"}

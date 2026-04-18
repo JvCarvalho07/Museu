@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR"><head><title>Museu Pirata do Imenso Mar</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/00-reset.css">
+<link rel="stylesheet" href="assets/css/01-tokens.css">
+<link rel="stylesheet" href="assets/css/02-base.css">
+<link rel="stylesheet" href="assets/css/03-layout.css">
+<link rel="stylesheet" href="assets/css/04-components.css">
+<link rel="stylesheet" href="assets/css/05-nav.css">
+<link rel="stylesheet" href="assets/css/10-effects.css">
+<script src="assets/js/00-data.js"></script>
+<script src="assets/js/01-utils.js"></script>
+<script src="assets/js/02-nav.js" defer></script>
+<script src="assets/js/03-reveal.js" defer></script>
+<script src="assets/js/08-theme.js" defer></script>
+<script src="assets/js/09-guards.js" defer></script>
+<script src="assets/js/10-footer.js" defer></script>
+<link rel="stylesheet" href="assets/css/06-home.css"><script src="assets/js/04-home.js" defer></script></head>
+<body data-wall="kaun">
+<header class="site-header container">
+  <div class="nav-shell">
+    <a class="brand" href="index.html"><small class="eyebrow">Museu Pirata</small><div class="brand-title">Poderes Zero do Imenso Mar</div></a>
+    <nav class="nav-links">
+      <a class="nav-btn" data-nav href="index.html">Entrada</a>
+      <a class="nav-btn" data-nav href="alas/kaun.html">Kaun</a>
+      <a class="nav-btn" data-nav href="alas/elytas.html">Elytas</a>
+      <a class="nav-btn" data-nav href="alas/myst.html">Myst</a>
+      <a class="nav-btn" data-nav href="alas/cataclysm.html">Cataclysm</a>
+      <a class="nav-btn" data-nav href="contexto.html">Contexto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container space-md">
+<section class="hero">
+  <div class="hero-copy reveal">
+    <div class="eyebrow">Museu Pirata do Imenso Mar</div>
+    <h1 class="display" style="font-size:clamp(56px,8vw,118px);max-width:900px;margin:22px 0 0">Relíquias que sobreviveram tempo demais.</h1>
+    <p class="lead" style="max-width:720px;margin-top:28px">Objetos gravados preservados como peças marítimas de valor indevido. Madeira, metal, silêncio e distância. <span data-total-reliquias></span> relíquias dispostas como acervo.</p>
+    <div style="margin-top:28px"><a class="button" href="alas/kaun.html">Entrar na coleção</a></div>
+  </div>
+  <div class="hero-rooms reveal">
+    <div class="room-door wall-kaun"><div class="eyebrow">Peças em circulação</div><h3>Kaun</h3></div><div class="room-door wall-elytas"><div class="eyebrow">Peças únicas</div><h3>Elytas</h3></div><div class="room-door wall-myst"><div class="eyebrow">Lendas com marca</div><h3>Myst</h3></div><div class="room-door wall-cataclysm"><div class="eyebrow">Anomalias absolutas</div><h3>Cataclysm</h3></div>
+  </div>
+</section>
+<section class="space-md grid-2">
+  <a class="room-grid-link reveal wall-kaun" href="alas/kaun.html"><div class="eyebrow">Peças em circulação</div><div class="title" style="font-size:54px;margin-top:22px">Kaun</div><p class="body-copy" style="margin-top:18px">Objetos que ainda trocam de mão em portos, arsenais, mercados negros e camarotes de navio.</p><div class="body-copy link-arrow" style="margin-top:28px;color:#e5c08a">Visitar ala</div></a><a class="room-grid-link reveal wall-elytas" href="alas/elytas.html"><div class="eyebrow">Peças únicas</div><div class="title" style="font-size:54px;margin-top:22px">Elytas</div><p class="body-copy" style="margin-top:18px">Objetos cercados por herança, guerra, favor, chantagem e nomes que o mar ainda não esqueceu.</p><div class="body-copy link-arrow" style="margin-top:28px;color:#e5c08a">Visitar ala</div></a><a class="room-grid-link reveal wall-myst" href="alas/myst.html"><div class="eyebrow">Lendas com marca</div><div class="title" style="font-size:54px;margin-top:22px">Myst</div><p class="body-copy" style="margin-top:18px">Relíquias que deixam prova no corpo do portador. O acervo aqui já não parece apenas raro; parece ofensivo à escala humana.</p><div class="body-copy link-arrow" style="margin-top:28px;color:#e5c08a">Visitar ala</div></a><a class="room-grid-link reveal wall-cataclysm" href="alas/cataclysm.html"><div class="eyebrow">Anomalias absolutas</div><div class="title" style="font-size:54px;margin-top:22px">Cataclysm</div><p class="body-copy" style="margin-top:18px">Entradas de acesso controlado. O museu registra a existência dessas peças sem a pretensão de domesticá-las.</p><div class="body-copy link-arrow" style="margin-top:28px;color:#e5c08a">Visitar ala</div></a>
+</section>
+</main>
+<footer class="container space-lg">
+  <div class="panel">
+    <div class="footer-links">
+      <a href="index.html">Entrada</a>
+      <a href="contexto.html">Contexto</a>
+      <a href="alas/kaun.html">Kaun</a>
+      <a href="alas/elytas.html">Elytas</a>
+      <a href="alas/myst.html">Myst</a>
+      <a href="alas/cataclysm.html">Cataclysm</a>
+    </div>
+    <p class="body-copy" style="margin-top:18px">Versão estática para abrir direto no navegador. <span data-year></span>.</p>
+  </div>
+</footer>
+</body></html>

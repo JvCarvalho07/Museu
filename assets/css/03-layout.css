@@ -1,0 +1,7 @@
+.site-header{position:sticky;top:0;z-index:20;padding-top:16px}.nav-shell{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 16px;border:1px solid rgba(138,93,55,.3);background:rgba(0,0,0,.42);backdrop-filter:blur(12px);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.brand small{display:block}.brand-title{font-family:var(--serif);font-size:18px}.nav-links{display:flex;gap:8px;flex-wrap:wrap}.stack{display:grid;gap:22px}.grid-2{display:grid;gap:24px}.grid-3{display:grid;gap:16px}.grid-4{display:grid;gap:18px}
+@media(min-width:900px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}}
+.hero{min-height:86svh;display:grid;gap:48px;align-items:center}.hero-rooms{display:grid;gap:16px}.hero-copy{max-width:780px}
+@media(min-width:980px){.hero{grid-template-columns:1.08fr .92fr;gap:72px}.hero-rooms{grid-template-columns:1fr 1fr}}
+.room-entries{display:grid;gap:22px}.relic-layout{display:grid;gap:34px}.two-column{display:grid;gap:28px}.split-hero{display:grid;gap:28px}
+@media(min-width:980px){.relic-layout{grid-template-columns:.84fr 1.16fr;align-items:center}.two-column{grid-template-columns:.92fr 1.08fr}.split-hero{grid-template-columns:1.05fr .95fr;align-items:end}}

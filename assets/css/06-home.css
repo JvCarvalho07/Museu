@@ -1,0 +1,2 @@
+.room-door{padding:26px;border:1px solid var(--line);background:linear-gradient(to bottom right,rgba(47,29,22,.92),rgba(16,12,10,.96));border-radius:18px}.room-door h3{font-family:var(--serif);font-size:38px;margin:28px 0 0}.room-grid-link{padding:36px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(to bottom right,rgba(47,29,22,.92),rgba(16,12,10,.96));display:block;transition:.2s ease}.room-grid-link:hover{transform:translateY(-2px)}
+.room-grid-link p{max-width:36ch}

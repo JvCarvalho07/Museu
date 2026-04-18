@@ -1,0 +1,25 @@
+.room-header{border:1px solid var(--line);border-radius:22px;padding:42px;background:linear-gradient(to bottom right,rgba(47,29,22,.92),rgba(16,12,10,.96))}
+.meta-strip{display:grid;gap:16px}.meta-strip .meta{padding:20px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.14)}
+@media(min-width:800px){.meta-strip{grid-template-columns:repeat(3,1fr)}}
+
+.room-cataclysm{gap:38px}
+.cataclysm-head{padding:12px 0 6px;border-bottom:1px solid rgba(138,93,55,.18)}
+.cataclysm-title{font-size:clamp(64px,8vw,128px);margin-top:18px}
+.cataclysm-lead{max-width:68ch;margin-top:20px}
+.cataclysm-strip{display:grid;gap:1px;border-top:1px solid rgba(138,93,55,.2);border-bottom:1px solid rgba(138,93,55,.2)}
+.cataclysm-strip div{padding:18px 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#cdb99d}
+@media(min-width:900px){.cataclysm-strip{grid-template-columns:repeat(3,1fr)}.cataclysm-strip div{text-align:center}}
+.cataclysm-focus-link{display:grid;gap:26px;align-items:center;padding:0 0 16px;border-bottom:1px solid rgba(138,93,55,.18)}
+.cataclysm-focus-link img{display:block;width:100%;max-width:520px;height:auto;border:1px solid rgba(138,93,55,.18)}
+.cataclysm-focus-copy h2{font-size:clamp(34px,4.2vw,58px);margin-top:14px}
+.cataclysm-focus-copy p{margin-top:18px;max-width:54ch}
+.cataclysm-link{display:inline-block;margin-top:18px;color:var(--text)}
+@media(min-width:980px){.cataclysm-focus-link{grid-template-columns:1fr .8fr}}
+
+.room-entries-cataclysm{gap:18px}
+.room-entries-cataclysm .card-link{border:none;border-top:1px solid rgba(138,93,55,.2);border-radius:0;background:transparent;padding:24px 0;box-shadow:none}
+.room-entries-cataclysm .card-link:hover{transform:none;border-color:rgba(195,154,104,.26);background:transparent}
+.room-entries-cataclysm .grid-2{grid-template-columns:1fr !important;gap:10px;margin-top:18px !important}
+.room-entries-cataclysm .panel{padding:0;border:none;border-radius:0;background:transparent}
+.room-entries-cataclysm .title{font-size:clamp(30px,4vw,48px)!important}
+.room-entries-cataclysm .body-copy{max-width:62ch}

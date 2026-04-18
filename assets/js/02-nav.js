@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-nav]').forEach(el=>{if(el.getAttribute('href')===location.pathname.split('/').pop()||el.href===location.href)el.classList.add('active')})});

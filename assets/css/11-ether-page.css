@@ -1,0 +1,151 @@
+:root{
+  --bg:#07090b;
+  --ink:#0d0e10;
+  --salt:#e4dccf;
+  --salt-soft:#beb4a4;
+  --salt-faint:#8d8478;
+  --teal-0:#081319;
+  --teal-1:#0c1f27;
+  --teal-2:#18353a;
+  --foam:#c1cbc6;
+  --rust:#735534;
+  --rust-soft:#9a7449;
+  --rust-dark:#241912;
+  --line:rgba(213,205,194,.13);
+  --line-strong:rgba(213,205,194,.23);
+  --shadow:0 28px 80px rgba(0,0,0,.34);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, system-ui, Arial, sans-serif;
+}
+html,body{
+  background:
+    radial-gradient(circle at 50% -10%, rgba(83,113,116,.22), transparent 26%),
+    linear-gradient(to bottom, #061015 0%, #0b1014 26%, #12110f 63%, #080808 100%);
+  color:var(--salt);
+  font-family:var(--sans);
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.045;
+  background-image:linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+  background-size:72px 72px;
+}
+.ether-shell.v7{position:relative; z-index:1; width:min(1380px, calc(100vw - 48px)); margin:0 auto; padding:34px 0 88px;}
+.ether-topline{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:24px; color:var(--salt-faint); font-size:12px; letter-spacing:.11em; text-transform:uppercase}
+.ether-topline a{color:inherit}.ether-topline a:hover{color:var(--salt)}
+.ether-back{display:inline-flex; align-items:center; gap:10px; padding:12px 15px; border:1px solid rgba(154,116,73,.22); color:var(--salt); background:rgba(255,255,255,.02)}
+.ether-back:hover{background:rgba(255,255,255,.04)}
+
+.ether-hero{
+  position:relative;
+  min-height:820px;
+  padding:62px 58px 56px;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg, rgba(5,9,11,.9) 0%, rgba(6,12,15,.8) 35%, rgba(8,19,24,.58) 100%),
+    linear-gradient(to bottom, rgba(8,25,31,.12), rgba(8,25,31,.18)),
+    url('../img/eter-v7-main.png') center 22% / cover no-repeat;
+  box-shadow:var(--shadow);
+}
+.ether-hero::before{
+  content:""; position:absolute; inset:0;
+  background:
+    radial-gradient(circle at 76% 62%, rgba(181,204,200,.16), transparent 22%),
+    radial-gradient(circle at 18% 24%, rgba(12,44,52,.36), transparent 28%),
+    linear-gradient(to bottom, transparent 0%, rgba(6,7,8,.26) 74%, rgba(6,7,8,.72) 100%);
+  pointer-events:none;
+}
+.hero-grid{position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); gap:64px; align-items:end; min-height:700px}
+.hero-figure{margin:0; align-self:center; max-width:520px}
+.hero-figure img{display:block; width:100%; filter:contrast(1.04) saturate(.96) drop-shadow(0 40px 56px rgba(0,0,0,.4));}
+.hero-figure figcaption{margin-top:18px; max-width:36ch; color:var(--salt-soft); font-size:13px; line-height:1.8}
+.hero-copy{padding-top:44px}
+.hero-kicker,.eyebrow,.term,.hero-meta span,.cataclysm-side-note span{font-size:10px; letter-spacing:.34em; text-transform:uppercase; color:var(--foam)}
+.hero-copy h1{margin:18px 0 18px; font-family:var(--serif); font-size:clamp(78px,9vw,142px); line-height:.9; letter-spacing:-.05em; text-shadow:0 2px 20px rgba(0,0,0,.2)}
+.hero-deck{max-width:62ch; margin:0; color:var(--salt-soft); font-size:18px; line-height:1.96}
+.hero-meta{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px 28px; margin-top:36px; padding-top:22px; border-top:1px solid rgba(212,204,194,.15)}
+.hero-meta div{display:grid; gap:8px; padding-bottom:14px; border-bottom:1px solid rgba(212,204,194,.1)}
+.hero-meta strong{font-size:16px; line-height:1.65; font-weight:500; color:var(--salt)}
+.hero-hesitation{margin-top:34px; padding-top:20px; max-width:46ch; border-top:1px solid rgba(193,203,198,.18)}
+.hero-hesitation span{display:block; color:var(--salt-faint); font-size:10px; letter-spacing:.34em; text-transform:uppercase; margin-bottom:10px}
+.hero-hesitation p{margin:0; font-family:var(--serif); font-size:36px; line-height:1.02; letter-spacing:-.03em}
+
+.section-head{display:grid; gap:14px}
+.section-head.centered{text-align:center; justify-items:center}
+.section-head.left{max-width:60ch}
+.section-head h2{margin:0; font-family:var(--serif); font-size:clamp(42px,5vw,72px); line-height:.94; letter-spacing:-.04em}
+.section-head p{margin:0; color:var(--salt-soft); font-size:18px; line-height:1.9; max-width:62ch}
+
+.ether-seals-stage{
+  position:relative;
+  padding:86px 56px 90px;
+  background:
+    linear-gradient(to bottom, rgba(36,24,18,.88), rgba(13,10,9,.98)),
+    radial-gradient(circle at 50% 0%, rgba(154,116,73,.16), transparent 22%);
+}
+.ether-seals-stage::before{
+  content:""; position:absolute; inset:0; opacity:.12; pointer-events:none;
+  background:url('../img/eter-v7-seals.png') center 32% / cover no-repeat;
+  filter:blur(14px) saturate(.7);
+}
+.ether-seals-stage > *{position:relative; z-index:1}
+.seals-ribbon{margin:36px 0 28px}
+.seals-ribbon img{display:block; width:100%; border-top:1px solid rgba(154,116,73,.24); border-bottom:1px solid rgba(154,116,73,.24)}
+.seals-notes{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px; padding-top:24px; border-top:1px solid rgba(154,116,73,.18)}
+.seals-notes div{display:grid; gap:10px}
+.seals-notes span{font-family:var(--serif); font-size:24px; line-height:1.02; color:var(--salt)}
+.seals-notes p{margin:0; color:var(--salt-soft); font-size:15px; line-height:1.88}
+
+.ether-cataclysm-stage{
+  position:relative;
+  min-height:760px;
+  margin-top:0;
+  background:
+    linear-gradient(90deg, rgba(7,10,11,.86) 0%, rgba(7,10,11,.45) 45%, rgba(7,10,11,.82) 100%),
+    linear-gradient(to bottom, rgba(5,6,7,.18) 0%, rgba(5,6,7,.54) 100%),
+    url('../img/eter-v7-cataclysm.png') center center / cover no-repeat;
+}
+.ether-cataclysm-stage::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:
+    linear-gradient(to bottom, rgba(10,9,8,1) 0%, rgba(10,9,8,0) 12%, rgba(8,8,8,0) 82%, rgba(8,8,8,1) 100%),
+    radial-gradient(circle at 70% 28%, rgba(221,231,224,.12), transparent 24%);
+}
+.cataclysm-overlay{position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.72fr); gap:56px; align-items:end; min-height:760px; padding:84px 56px 88px}
+.cataclysm-side-note{align-self:end; justify-self:end; max-width:28ch; padding:16px 0 0; border-top:1px solid rgba(228,220,207,.18)}
+.cataclysm-side-note p{margin:10px 0 0; color:var(--salt-soft); font-size:16px; line-height:1.9}
+
+.ether-dossier{padding:70px 0 0; border-top:1px solid var(--line-strong); background:linear-gradient(to bottom, rgba(10,10,10,0), rgba(10,10,10,.05))}
+.dossier-row{display:grid; grid-template-columns:190px 1fr; gap:20px; padding:22px 0; border-bottom:1px solid var(--line)}
+.dossier-row .term{color:var(--salt-faint); padding-top:4px}
+.dossier-row .desc{font-size:17px; line-height:1.92; color:var(--salt-soft); max-width:72ch}
+.dossier-row.feature .desc{font-family:var(--serif); font-size:42px; line-height:1.02; letter-spacing:-.03em; color:var(--salt); max-width:18ch}
+
+.ether-bottom{display:flex; justify-content:space-between; align-items:center; gap:20px; padding-top:26px; margin-top:20px; color:var(--salt-faint); font-size:12px; letter-spacing:.12em; text-transform:uppercase}
+
+@media (max-width: 1180px){
+  .hero-grid,.cataclysm-overlay{grid-template-columns:1fr; gap:34px}
+  .hero-copy{padding-top:0}
+  .hero-figure{max-width:480px}
+  .hero-copy h1{font-size:82px}
+  .cataclysm-overlay{padding-top:92px; align-items:start}
+  .cataclysm-side-note{justify-self:start}
+}
+@media (max-width: 820px){
+  .ether-shell.v7{width:min(100vw - 28px, 1380px); padding-top:22px}
+  .ether-topline{flex-direction:column; align-items:flex-start; gap:10px}
+  .ether-hero{padding:34px 22px 32px; min-height:auto}
+  .hero-grid{min-height:auto}
+  .hero-copy h1{font-size:56px}
+  .hero-deck,.section-head p,.cataclysm-side-note p,.dossier-row .desc{font-size:16px}
+  .hero-meta{grid-template-columns:1fr}
+  .hero-hesitation p{font-size:28px}
+  .ether-seals-stage{padding:60px 22px 64px}
+  .seals-notes{grid-template-columns:1fr; gap:18px}
+  .seals-notes span{font-size:22px}
+  .ether-cataclysm-stage{min-height:auto}
+  .cataclysm-overlay{min-height:auto; padding:62px 22px 64px}
+  .section-head h2{font-size:44px}
+  .dossier-row{grid-template-columns:1fr; gap:8px}
+  .dossier-row.feature .desc{font-size:30px; max-width:none}
+  .ether-bottom{flex-direction:column; align-items:flex-start}
+}
